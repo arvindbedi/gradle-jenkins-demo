@@ -1,0 +1,15 @@
+# Gradle
+.gradle/
+build/
+.sonar/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+bin/
+out/
+
+# Logs and OS files
+*.log
+.DS_Store
