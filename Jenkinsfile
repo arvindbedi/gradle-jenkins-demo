@@ -1,9 +1,9 @@
 pipeline {
     agent any
 
-    // Manage Jenkins -> Tools -> JDK installations -> name it: jdk-17
+    // Manage Jenkins -> Tools -> JDK installations -> name it: jdk17
     tools {
-        jdk 'jdk-17'
+        jdk 'jdk17'
     }
 
     options {
